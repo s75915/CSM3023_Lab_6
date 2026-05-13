@@ -1,0 +1,173 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 13 May 2026, 6:59:35 am
+    Author     : S75915 MOHD AZAMUDDIN BIN MAT YAMAN
+*/
+
+/* Modern Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+:root {
+--primary-color: #2563eb;
+--success-color: #16a34a;
+--bg-color: #f8fafc;
+--card-bg: #ffffff;
+--text-main: #1e293b;
+--text-muted: #64748b;
+--border-color: #e2e8f0;
+}
+body {
+font-family: 'Inter', sans-serif;
+background-color: var(--bg-color);
+color: var(--text-main);
+line-height: 1.6;
+margin: 0;
+padding: 40px 20px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.container {
+max-width: 850px;
+width: 100%;
+background: var(--card-bg);
+padding: 30px;
+border-radius: 16px;
+box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+h1 {
+font-size: 1.8rem;
+color: var(--text-main);
+border-left: 5px solid var(--primary-color);
+padding-left: 15px;
+margin-bottom: 30px;
+}
+/* --- TASK 1: Student Info Cards --- */
+.info-box {
+background: var(--bg-color);
+padding: 20px;
+border-radius: 10px;
+border: 1px solid var(--border-color);
+margin-top: 20px;
+}
+.info-label {
+font-weight: 600;
+color: var(--text-muted);
+font-size: 0.9rem;
+display: block;
+}
+.info-value {
+font-size: 1.2rem;
+margin-bottom: 15px;
+display: block;
+}
+/* --- TASK 2: Calculator Form --- */
+form {
+display: flex;
+flex-direction: column;
+gap: 15px;
+max-width: 300px;
+}
+input[type="text"], input[type="number"] {
+padding: 10px;
+border: 1px solid var(--border-color);
+border-radius: 8px;
+font-size: 1rem;
+}
+input[type="submit"], button {
+background: var(--primary-color);
+color: white;
+border: none;
+padding: 12px;
+border-radius: 8px;
+cursor: pointer;
+font-weight: 600;
+transition: background 0.2s;
+}
+input[type="submit"]:hover {
+background: #1d4ed8;
+}
+/* --- TASK 3 & 4: JSTL & Conditional Styling --- */
+.jstl-test-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 20px;
+}
+.status-pass {
+color: var(--success-color);
+font-weight: 600;
+background: #f0fdf4;
+padding: 4px 10px;
+border-radius: 20px;
+}
+/* --- TASK 5: Registered Student Table --- */
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+th {
+background-color: var(--bg-color);
+color: var(--text-main);
+text-align: left;
+padding: 12px;
+border-bottom: 2px solid var(--border-color);
+}
+td {
+padding: 12px;
+border-bottom: 1px solid var(--border-color);
+}
+tr:hover {
+background-color: #f1f5f9;
+}
+/* Dashboard List Style (from previous) */
+ul { list-style: none; padding: 0; }
+li { margin-bottom: 10px; border: 1px solid var(--border-color); border-radius: 8px; }
+li a { display: block; padding: 15px; text-decoration: none; color: var(--primary-color); font-weight: 500; }
+li:hover { background: var(--accent); }
+table {
+width: 100%;
+border-collapse: separate; /* Changed to allow rounded corners */
+border-spacing: 0;
+margin-top: 25px;
+border: 1px solid var(--border-color);
+border-radius: 12px; /* Smooth rounded corners for the table */
+overflow: hidden; /* Ensures background colors don't overlap corners */
+}
+th {
+background-color: #f1f5f9; /* Light gray-blue header */
+color: var(--text-main);
+font-weight: 600;
+text-align: left;
+padding: 16px;
+text-transform: uppercase;
+font-size: 0.85rem;
+letter-spacing: 0.05em;
+border-bottom: 2px solid var(--border-color);
+}
+td {
+padding: 16px;
+border-bottom: 1px solid var(--border-color);
+font-size: 1rem;
+color: var(--text-main);
+}
+/* Remove the bottom border from the last row */
+tr:last-child td {
+border-bottom: none;
+}
+/* Alternating row colors (Zebra striping) */
+tr:nth-child(even) {
+background-color: #fafbfd;
+}
+/* Highlight row on hover */
+tr:hover {
+background-color: #f0f7ff; /* Very light blue highlight */
+transition: background-color 0.2s ease;
+}
+/* Column specific alignment (Optional) */
+td:first-child, th:first-child {
+text-align: center; /* Centers the "No." column */
+width: 60px;
+}
